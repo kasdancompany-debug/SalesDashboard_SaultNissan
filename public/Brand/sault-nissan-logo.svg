@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 88" role="img" aria-labelledby="title desc">
+  <title id="title">Sault Nissan</title>
+  <desc id="desc">Dealership logo mark and wordmark</desc>
+  <defs>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+  <!-- Mark: circle + bar (high-contrast for dark UI) -->
+  <g transform="translate(130 34)">
+    <circle r="30" fill="none" stroke="url(#shine)" stroke-width="2.25"/>
+    <rect x="-22" y="-5" width="44" height="10" rx="1" fill="none" stroke="url(#shine)" stroke-width="2"/>
+    <text
+      x="0"
+      y="3"
+      text-anchor="middle"
+      fill="#f8fafc"
+      font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+      font-size="7.5"
+      font-weight="800"
+      letter-spacing="0.14em"
+    >NISSAN</text>
+  </g>
+  <text
+    x="130"
+    y="78"
+    text-anchor="middle"
+    fill="#f1f5f9"
+    font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+    font-size="15"
+    font-weight="700"
+    letter-spacing="0.02em"
+  >Sault Nissan</text>
+</svg>
